@@ -14,6 +14,7 @@ using PrimeBakes.Shared.Services.Storage;
 using PrimeBakes.Wasm;
 using PrimeBakes.Wasm.Services.Device;
 using PrimeBakes.Wasm.Services.Host;
+using PrimeBakes.Wasm.Services.Printing;
 using PrimeBakes.Wasm.Services.Storage;
 
 using Syncfusion.Blazor;
@@ -40,7 +41,7 @@ builder.Services.AddSingleton<IUpdateService, UpdateService>();
 builder.Services.AddSingleton<ILocalDbService, LocalDbService>();
 builder.Services.AddSingleton<IVibrationService, VibrationService>();
 builder.Services.AddSingleton<INotificationService, BrowserNotificationService>();
-builder.Services.AddSingleton<IBluetoothPrinterService, NullBluetoothPrinterService>();
+builder.Services.AddSingleton<IBluetoothPrinterService, WebSerialPrinterService>();
 builder.Services.AddSingleton<IDirectPrintService, NullDirectPrintService>();
 
 builder.Services.AddScoped<ISaveAndViewService, SaveAndViewService>();
