@@ -5,7 +5,7 @@
 
 <PageTitle>Send Notification - Prime Bakes</PageTitle>
 
-<MudBlazor.MudHotkey Key=JsKey.KeyS KeyModifiers=[JsKeyModifier.ControlLeft] OnHotkeyPressed="ConfirmSend" Disabled="@_isProcessing" />
+<MudBlazor.MudHotkey Key=JsKey.KeyS KeyModifiers=[JsKeyModifier.Control] OnHotkeyPressed="ConfirmSend" Disabled="@_isProcessing" />
 
 @if (_isLoading || _user is null)
 {

@@ -5,8 +5,8 @@
 
 <PageTitle>Settings - Prime Bakes</PageTitle>
 
-<MudBlazor.MudHotkey Key=JsKey.KeyS KeyModifiers=[JsKeyModifier.ControlLeft] OnHotkeyPressed="SaveSettings" Disabled="@_isProcessing" />
-<MudBlazor.MudHotkey Key=JsKey.KeyR KeyModifiers=[JsKeyModifier.ControlLeft] OnHotkeyPressed="ShowResetConfirmation" Disabled="@_isProcessing" />
+<MudBlazor.MudHotkey Key=JsKey.KeyS KeyModifiers=[JsKeyModifier.Control] OnHotkeyPressed="SaveSettings" Disabled="@_isProcessing" />
+<MudBlazor.MudHotkey Key=JsKey.KeyR KeyModifiers=[JsKeyModifier.Control] OnHotkeyPressed="ShowResetConfirmation" Disabled="@_isProcessing" />
 
 @if (_isLoading)
 {

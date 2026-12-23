@@ -6,8 +6,8 @@
 
 <PageTitle>Dining Dashboard - Prime Bakes</PageTitle>
 
-<MudBlazor.MudHotkey Key=JsKey.KeyF KeyModifiers=[JsKeyModifier.ControlLeft] OnHotkeyPressed="() => _firstFocus?.FocusAsync()" />
-<MudBlazor.MudHotkey Key=JsKey.KeyS KeyModifiers=[JsKeyModifier.ControlLeft] OnHotkeyPressed="SaveDesign" Disabled="@(!_designMode)" />
+<MudBlazor.MudHotkey Key=JsKey.KeyF KeyModifiers=[JsKeyModifier.Control] OnHotkeyPressed="() => _firstFocus?.FocusAsync()" />
+<MudBlazor.MudHotkey Key=JsKey.KeyS KeyModifiers=[JsKeyModifier.Control] OnHotkeyPressed="SaveDesign" Disabled="@(!_designMode)" />
 <MudBlazor.MudHotkey Key=JsKey.Escape OnHotkeyPressed="CancelDesign" Disabled="@(!_designMode)" />
 
 @if (_isLoading || _user is null)
