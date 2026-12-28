@@ -715,8 +715,6 @@ public partial class PurchasePage
 			item.Remarks = string.IsNullOrWhiteSpace(item.Remarks) ? null : item.Remarks.Trim();
 		}
 
-		_cart = [.. _cart.OrderBy(s => s.ItemName)];
-
 		_purchase.CompanyId = _selectedCompany.Id;
 		_purchase.PartyId = _selectedParty.Id;
 		_purchase.PurchaseOrderId = _selectedPurchaseOrder?.Id;
@@ -888,13 +886,13 @@ public partial class PurchasePage
 			return;
 
 		_isUploadDialogVisible = true;
-		
+
 	}
 
 	private void CloseUploadDialog()
 	{
 		_isUploadDialogVisible = false;
-		
+
 	}
 
 	private async Task OnUploaderFileChange(UploadChangeEventArgs args)

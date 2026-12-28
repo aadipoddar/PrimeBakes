@@ -427,8 +427,6 @@ public partial class KitchenIssueReturnPage
 			item.Remarks = string.IsNullOrWhiteSpace(item.Remarks) ? null : item.Remarks.Trim();
 		}
 
-		_cart = [.. _cart.OrderBy(s => s.ItemName)];
-
 		_kitchenIssueReturn.CompanyId = _selectedCompany.Id;
 		_kitchenIssueReturn.KitchenId = _selectedKitchen.Id;
 		_kitchenIssueReturn.TotalItems = _cart.Count;

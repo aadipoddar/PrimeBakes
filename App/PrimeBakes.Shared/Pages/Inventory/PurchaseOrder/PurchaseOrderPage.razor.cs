@@ -412,8 +412,6 @@ public partial class PurchaseOrderPage
 			item.Remarks = string.IsNullOrWhiteSpace(item.Remarks) ? null : item.Remarks.Trim();
 		}
 
-		_cart = [.. _cart.OrderBy(s => s.ItemName)];
-
 		_purchaseOrder.TotalItems = _cart.Count;
 		_purchaseOrder.TotalQuantity = _cart.Sum(x => x.Quantity);
 
